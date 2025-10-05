@@ -89,3 +89,13 @@ yarn-error.log*
 lambda-deployment.zip
 lambda-package/
 memory/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate.d/
+*.tfvars
+!terraform.tfvars
+!prod.tfvars
