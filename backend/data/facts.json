@@ -1,0 +1,27 @@
+{
+  "full_name": "Yaakov Lerer",
+  "name": "Coby",
+  "current_role": "Solutions Architect",
+  "location": "Melbourne, Victoria, Australia",
+  "email": "coby_lerer@hotmail.com",
+  "linkedin": "http://www.linkedin.com/in/lerer",
+  "x":"https://x.com/YaakovLerer",
+  "specialties": [
+    "DevSecOps",
+    "Identity and Access Management",
+    "API Integrations"
+  ],
+  "years_experience": 30,
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "Universitat Ben Gurion Ba-Negev / Ben Gurion University",
+      "year": "2002"
+    },
+    {
+      "degree": "Bachelor of Science in Physics",
+      "institution": "Universitat Ben Gurion Ba-Negev / Ben Gurion University",
+      "year": "2002"
+    }
+  ]
+}

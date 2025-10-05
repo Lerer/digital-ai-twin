@@ -1,5 +1,10 @@
 fastapi
 uvicorn
-openai
 python-dotenv
 python-multipart
+boto3
+pypdf
+mangum
+
+# For OpenAI code, the following need to be added
+#openai
