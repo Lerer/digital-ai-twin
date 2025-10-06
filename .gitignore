@@ -26,6 +26,8 @@ Thumbs.db
 .env.production.local
 .env.*.local
 backend/.env
+.env.*
+!.env.example
 
 # Log files
 *.log
@@ -36,6 +38,7 @@ backend/.env
 __pycache__/
 *.py[cod]
 *$py.class
+*.pyc
 
 # C extensions
 *.so
@@ -88,6 +91,8 @@ yarn-error.log*
 #project specific
 lambda-deployment.zip
 lambda-package/
+
+# Memory storage (contains conversation history)
 memory/
 
 # Terraform
@@ -99,3 +104,7 @@ terraform.tfstate.d/
 *.tfvars
 !terraform.tfvars
 !prod.tfvars
+*.tfvars.secret
+
+# AWS
+.aws/
