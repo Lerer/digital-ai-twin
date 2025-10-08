@@ -105,6 +105,8 @@ terraform.tfstate.d/
 !terraform.tfvars
 !prod.tfvars
 *.tfvars.secret
+terraform/backend-setup.tf
+terraform/github-oidc.tf
 
 # AWS
 .aws/
